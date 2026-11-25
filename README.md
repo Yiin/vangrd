@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-19 21:00** · [Planned attacks send again](CHANGELOG.md#entry-202611192100-535883daed86)
+Latest product note: **2026-11-25 00:24** · [Filter scanned oases by animal count](CHANGELOG.md#entry-202611250024-6731a1cbe5fd)
 
 Recent product updates:
 
+- 2026-11-25 · [Filter scanned oases by animal count](CHANGELOG.md#entry-202611250024-6731a1cbe5fd)
 - 2026-11-19 · [Planned attacks send again](CHANGELOG.md#entry-202611192100-535883daed86)
 - 2026-11-17 · [Smithy uses the Plus queue](CHANGELOG.md#entry-202611170238-91182ce36d8d)
-- 2026-11-15 · [Send resources to confederates](CHANGELOG.md#entry-202611151835-804cac6de7e1)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
