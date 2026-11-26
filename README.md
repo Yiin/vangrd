@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-25 00:24** · [Filter scanned oases by animal count](CHANGELOG.md#entry-202611250024-6731a1cbe5fd)
+Latest product note: **2026-11-25 13:06** · [Select multiple oasis resource types](CHANGELOG.md#entry-202611251306-69c794a57216)
 
 Recent product updates:
 
+- 2026-11-25 · [Select multiple oasis resource types](CHANGELOG.md#entry-202611251306-69c794a57216)
 - 2026-11-25 · [Filter scanned oases by animal count](CHANGELOG.md#entry-202611250024-6731a1cbe5fd)
 - 2026-11-19 · [Planned attacks send again](CHANGELOG.md#entry-202611192100-535883daed86)
-- 2026-11-17 · [Smithy uses the Plus queue](CHANGELOG.md#entry-202611170238-91182ce36d8d)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
