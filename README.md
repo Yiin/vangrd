@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-25 13:06** · [Select multiple oasis resource types](CHANGELOG.md#entry-202611251306-69c794a57216)
+Latest product note: **2026-11-26 21:02** · [Travel times include Ancient Powers](CHANGELOG.md#entry-202611262102-c7eff6f43d7d)
 
 Recent product updates:
 
+- 2026-11-26 · [Travel times include Ancient Powers](CHANGELOG.md#entry-202611262102-c7eff6f43d7d)
 - 2026-11-25 · [Select multiple oasis resource types](CHANGELOG.md#entry-202611251306-69c794a57216)
 - 2026-11-25 · [Filter scanned oases by animal count](CHANGELOG.md#entry-202611250024-6731a1cbe5fd)
-- 2026-11-19 · [Planned attacks send again](CHANGELOG.md#entry-202611192100-535883daed86)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
