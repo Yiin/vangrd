@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-27 18:45** · [Play the game works again](CHANGELOG.md#entry-202611271845-0840cc0af84f)
+Latest product note: **2026-11-29 03:41** · [Correct travel times on special worlds](CHANGELOG.md#entry-202611290341-ed7452dbfc4a)
 
 Recent product updates:
 
+- 2026-11-29 · [Correct travel times on special worlds](CHANGELOG.md#entry-202611290341-ed7452dbfc4a)
+- 2026-11-28 · [New guide: Fleets](CHANGELOG.md#entry-202611280518-45a4449a188b)
 - 2026-11-27 · [Play the game works again](CHANGELOG.md#entry-202611271845-0840cc0af84f)
-- 2026-11-27 · [Attack icon stays in your village list](CHANGELOG.md#entry-202611270608-bd3bbe8726b3)
-- 2026-11-26 · [Travel times include Ancient Powers](CHANGELOG.md#entry-202611262102-c7eff6f43d7d)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
