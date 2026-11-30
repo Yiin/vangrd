@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-29 03:41** · [Correct travel times on special worlds](CHANGELOG.md#entry-202611290341-ed7452dbfc4a)
+Latest product note: **2026-11-29 19:57** · [Faster, clearer Fleet Resources](CHANGELOG.md#entry-202611291957-9ffa0ded4c82)
 
 Recent product updates:
 
+- 2026-11-29 · [Faster, clearer Fleet Resources](CHANGELOG.md#entry-202611291957-9ffa0ded4c82)
 - 2026-11-29 · [Correct travel times on special worlds](CHANGELOG.md#entry-202611290341-ed7452dbfc4a)
 - 2026-11-28 · [New guide: Fleets](CHANGELOG.md#entry-202611280518-45a4449a188b)
-- 2026-11-27 · [Play the game works again](CHANGELOG.md#entry-202611271845-0840cc0af84f)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
