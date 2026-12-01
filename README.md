@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-11-29 19:57** · [Faster, clearer Fleet Resources](CHANGELOG.md#entry-202611291957-9ffa0ded4c82)
+Latest product note: **2026-12-01 04:20** · [Oases come back to your farm lists](CHANGELOG.md#entry-202612010420-6676b8901ddf)
 
 Recent product updates:
 
+- 2026-12-01 · [Oases come back to your farm lists](CHANGELOG.md#entry-202612010420-6676b8901ddf)
+- 2026-12-01 · [A smarter chat that reads screenshots](CHANGELOG.md#entry-202612010159-65370f4a13bf)
 - 2026-11-29 · [Faster, clearer Fleet Resources](CHANGELOG.md#entry-202611291957-9ffa0ded4c82)
-- 2026-11-29 · [Correct travel times on special worlds](CHANGELOG.md#entry-202611290341-ed7452dbfc4a)
-- 2026-11-28 · [New guide: Fleets](CHANGELOG.md#entry-202611280518-45a4449a188b)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
