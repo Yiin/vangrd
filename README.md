@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-12-01 04:20** · [Oases come back to your farm lists](CHANGELOG.md#entry-202612010420-6676b8901ddf)
+Latest product note: **2026-12-02 06:24** · [Reliable edits on large targeted raid lists](CHANGELOG.md#entry-202612020624-dcbaf6132dba)
 
 Recent product updates:
 
-- 2026-12-01 · [Oases come back to your farm lists](CHANGELOG.md#entry-202612010420-6676b8901ddf)
-- 2026-12-01 · [A smarter chat that reads screenshots](CHANGELOG.md#entry-202612010159-65370f4a13bf)
-- 2026-11-29 · [Faster, clearer Fleet Resources](CHANGELOG.md#entry-202611291957-9ffa0ded4c82)
+- 2026-12-02 · [Reliable edits on large targeted raid lists](CHANGELOG.md#entry-202612020624-dcbaf6132dba)
+- 2026-12-02 · [See and adjust travel bonuses in Attack Planner](CHANGELOG.md#entry-202612020341-65b24bd77cef)
+- 2026-12-02 · [Smarter oasis farming and hero hunts](CHANGELOG.md#entry-202612020238-d4ac2a50be06)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
