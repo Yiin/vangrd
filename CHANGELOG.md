@@ -56,7 +56,7 @@ On **Oasis Scanning**, you can now select multiple oases and press **Clear anima
 
 ### One Help chat for questions and the team
 
-Help is now one chat. The Vangrd assistant answers right away, and you can press **Ask Yiin** at any time to bring the team into the same chat. You can also get an email when Yiin replies. We are turning it on for players a few at a time.
+Help is now one chat. The Vangrd assistant answers right away, and you can press **Ask Admin** at any time to bring the team into the same chat. You can also get an email when Admin replies. We are turning it on for players a few at a time.
 
 <!-- entry-date: 2026-12-01T14:26 -->
 <a id="entry-202612011426-a6cfb33b4d83"></a>
