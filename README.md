@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-12-04 02:46** · [Steadier automatic troop training](CHANGELOG.md#entry-202612040246-5d37816c2733)
+Latest product note: **2026-12-07 05:21** · [New agent logins update every world](CHANGELOG.md#entry-202612070521-810fd01a7c98)
 
 Recent product updates:
 
+- 2026-12-07 · [New agent logins update every world](CHANGELOG.md#entry-202612070521-810fd01a7c98)
 - 2026-12-04 · [Steadier automatic troop training](CHANGELOG.md#entry-202612040246-5d37816c2733)
 - 2026-12-02 · [Reliable edits on large targeted raid lists](CHANGELOG.md#entry-202612020624-dcbaf6132dba)
-- 2026-12-02 · [See and adjust travel bonuses in Attack Planner](CHANGELOG.md#entry-202612020341-65b24bd77cef)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
