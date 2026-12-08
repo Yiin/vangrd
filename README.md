@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-12-07 05:21** · [New agent logins update every world](CHANGELOG.md#entry-202612070521-810fd01a7c98)
+Latest product note: **2026-12-07 08:55** · [Wrong lobby passwords show right away](CHANGELOG.md#entry-202612070855-8b917e7f4c53)
 
 Recent product updates:
 
+- 2026-12-07 · [Wrong lobby passwords show right away](CHANGELOG.md#entry-202612070855-8b917e7f4c53)
 - 2026-12-07 · [New agent logins update every world](CHANGELOG.md#entry-202612070521-810fd01a7c98)
 - 2026-12-04 · [Steadier automatic troop training](CHANGELOG.md#entry-202612040246-5d37816c2733)
-- 2026-12-02 · [Reliable edits on large targeted raid lists](CHANGELOG.md#entry-202612020624-dcbaf6132dba)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
