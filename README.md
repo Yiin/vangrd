@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-12-07 08:55** · [Wrong lobby passwords show right away](CHANGELOG.md#entry-202612070855-8b917e7f4c53)
+Latest product note: **2026-12-08 22:43** · [Keep resources in the hero](CHANGELOG.md#entry-202612082243-29a80601084b)
 
 Recent product updates:
 
-- 2026-12-07 · [Wrong lobby passwords show right away](CHANGELOG.md#entry-202612070855-8b917e7f4c53)
-- 2026-12-07 · [New agent logins update every world](CHANGELOG.md#entry-202612070521-810fd01a7c98)
-- 2026-12-04 · [Steadier automatic troop training](CHANGELOG.md#entry-202612040246-5d37816c2733)
+- 2026-12-08 · [Keep resources in the hero](CHANGELOG.md#entry-202612082243-29a80601084b)
+- 2026-12-08 · [Choose the troop mix for oasis clearing](CHANGELOG.md#entry-202612082230-fab0ee540136)
+- 2026-12-08 · [Own Smithy level for each troop](CHANGELOG.md#entry-202612082217-13bfeb8c132f)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
