@@ -12,13 +12,13 @@ Its commits track public documentation. The product changelog records applicatio
 ## Recent maintenance
 
 <!-- changelog-summary:start -->
-Latest product note: **2026-12-08 22:43** · [Keep resources in the hero](CHANGELOG.md#entry-202612082243-29a80601084b)
+Latest product note: **2026-12-11 00:04** · [Lead waves and lead plans in the attack planner](CHANGELOG.md#entry-202612110004-83ec17344fc5)
 
 Recent product updates:
 
-- 2026-12-08 · [Keep resources in the hero](CHANGELOG.md#entry-202612082243-29a80601084b)
-- 2026-12-08 · [Choose the troop mix for oasis clearing](CHANGELOG.md#entry-202612082230-fab0ee540136)
-- 2026-12-08 · [Own Smithy level for each troop](CHANGELOG.md#entry-202612082217-13bfeb8c132f)
+- 2026-12-11 · [Lead waves and lead plans in the attack planner](CHANGELOG.md#entry-202612110004-83ec17344fc5)
+- 2026-12-10 · [The hero stays home for your attacks](CHANGELOG.md#entry-202612102334-ac1c16734a13)
+- 2026-12-10 · [Rest warning on the Natural schedule](CHANGELOG.md#entry-202612102321-7dfbca04e54f)
 
 [Full product changelog](CHANGELOG.md) · [Website changelog](https://vangrd.bot/changelog)
 
